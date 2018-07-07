@@ -38,7 +38,9 @@ At the moment it's not possible to use the same Redis server for multiple users.
 How could this be implemented?
 
 **Channels** are user specific. Every user has their own set of channels. (user, channel)
+
 **Read status** is user specific. Every user hash their own set of read status according to the relation (item, channel, read).
+
 **Items** are global. Removing an item should only happen when no user has access to the item anymore.
 
 ## Redis commands used in Ekster storage backend
