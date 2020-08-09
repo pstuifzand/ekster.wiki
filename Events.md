@@ -1,5 +1,3 @@
-# Ekster Events
-
 I started building an events backend for Ekster. With the events it becomes possible to send realtime updates of the state of the service. 
 
 ## New item events `new item`
